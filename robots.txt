@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://meno2.github.io/schaatsbaas-site/sitemap.xml

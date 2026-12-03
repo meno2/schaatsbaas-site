@@ -1,0 +1,95 @@
+# SchaatsBaas
+
+> SchaatsBaas is a free iPhone app for speed skaters (in Dutch). It automatically counts laps and lap times on
+> long-track ice rinks using the iPhone's motion sensors, shows speed on the straights versus the bends, tracks
+> personal records and season goals, and records natural-ice skating and tours with GPS. No account, no ads,
+> no tracking: all data stays on the iPhone.
+
+- App Store: https://apps.apple.com/nl/app/schaatsbaas/id6832079261
+- Website: https://meno2.github.io/schaatsbaas-site/
+- Price: free (no ads, no subscription, no in-app purchases)
+- Platform: iPhone, iOS 17 or later
+- Language: Dutch (Nederlands)
+- Category: Sports
+- Current version: 1.0.2
+- Made by: Menno Berger, Leiden, the Netherlands
+- Contact: menno.berger@icloud.com
+
+## Wat is SchaatsBaas (Nederlands)
+
+SchaatsBaas is een gratis iPhone-app die automatisch je rondes en rondetijden telt op de ijsbaan, je snelheid op de rechte stukken en in de bochten laat zien en je records en seizoen bijhoudt. Ook voor natuurijs. Je stopt je telefoon in je zak, drukt op Start en schaatst; SchaatsBaas telt een ronde zodra je uit de
+bocht komt. Geschikt voor recreanten en trainende schaatsers op de 400-, 333- en 250-meterbaan, en voor natuurijs.
+
+## Functies
+
+- **Rondes tellen, vanzelf**: Telefoon in je zak, op Start drukken en schaatsen. De bewegingssensoren van je iPhone herkennen de bochten en tellen een ronde zodra je uit de bocht komt. Op een 400-, 333- of 250-meterbaan, of met je eigen baanlengte. Live: totale tijd, afstand, gemiddelde snelheid en de lopende ronde. Elke ronde vergeleken met je vorige en je beste. Trilling, geluid of je rondetijd voorgelezen via AirPods.
+- **Rechte stukken en bochten**: Zie precies waar je tijd laat liggen. SchaatsBaas splitst elke ronde in rechte stukken en bochten. Snelheid op het rechte eind en in de bocht, per ronde. Snelste ronde, beste 5 ronden op rij en topsnelheid. Kilometertijden en je snelste 1, 3, 5 en 10 km.
+- **Natuurijs**: Vriest het? Kies Natuurijs en rijd rondjes waar je wilt. De app haalt het parcours uit je GPS, meet de rondelengte en telt de rondes, ook als je een stuk afsnijdt. GPS-tocht met afstand, tijd en route op de kaart. Rondes op een plas of sloot, zonder vaste baan. Snelste ronde per rondelengte.
+- **Records en je seizoen**: Na Stop zie je meteen je afstand, rondes, snelheid en nieuwe persoonlijke records. Statistieken laten je hele seizoen zien. Seizoensdoel in kilometers, en hoe vaak je de Elfstedentocht al bij elkaar reed. Records per afstand en trendlijnen voor snelheid. Kilometers per maand, naast vorig seizoen.
+- **Hartslag**: Koppel een Bluetooth-hartslagband en zie je hartslag live tijdens het schaatsen. Gemiddelde en maximale hartslag. Tijd per hartslagzone, op basis van je eigen maximale hartslag.
+- **Live op je vergrendelscherm**: De opname loopt door met je scherm op slot. Tijd, afstand, rondes en hartslag staan op je vergrendelscherm en in het Dynamic Island. Live-scherm inklappen terwijl de opname doorloopt. Sessies van dezelfde dag samenvoegen. Deel een sessie als plaatje.
+- **Slagen (beta)**: Je telefoon voelt elke afzet. Zo zie je je slagfrequentie en meters per slag, op het rechte eind en in de bocht.
+- **Jouw gegevens blijven van jou**: Alles blijft op je iPhone. Geen account, geen server, geen advertenties en geen tracking. Sessies als workout naar Apple Health, als je dat wilt. Sessies bewerken, rondes uitsluiten. Ruwe meetgegevens exporteren en importeren.
+
+## Veelgestelde vragen
+
+### Wat is SchaatsBaas?
+SchaatsBaas is een gratis iPhone-app voor schaatsers. De app telt automatisch je rondes en rondetijden op de ijsbaan, laat je snelheid op de rechte stukken en in de bochten zien en houdt je records en je seizoen bij. Op natuurijs meet de app je tocht en je rondes met GPS.
+
+### Hoe telt SchaatsBaas mijn rondes?
+Met de bewegingssensoren van je iPhone. De app herkent wanneer je een bocht in- en uitrijdt en telt een ronde bij het uitkomen van de bocht. Je hoeft niets in te drukken: telefoon in een strakke zak en schaatsen. Op natuurijs komen het parcours en de rondes uit je GPS.
+
+### Kost SchaatsBaas geld?
+Nee. SchaatsBaas is gratis, zonder advertenties, abonnement of account.
+
+### Op welke ijsbanen werkt SchaatsBaas?
+Op elke langebaan van 400, 333 of 250 meter, en met een eigen baanlengte op andere banen. De app kent de Nederlandse kunstijsbanen, van Thialf in Heerenveen tot De Uithof in Den Haag, en herkent de baan aan je locatie. Op natuurijs kies je Natuurijs of GPS-tocht.
+
+### Heb ik een Apple Watch of sensor nodig?
+Nee, je iPhone is genoeg. Een Bluetooth-hartslagband is optioneel, voor je hartslag en hartslagzones.
+
+### Werkt SchaatsBaas met mijn scherm op slot?
+Ja. De opname loopt door en je ziet tijd, afstand en rondes op je vergrendelscherm en in het Dynamic Island. Geef de app toegang tot je locatie, of laat je rondetijden voorlezen, zodat iOS de opname niet stopzet.
+
+### Waar blijven mijn gegevens?
+Alleen op je eigen iPhone. Er is geen account en geen server. Als je wilt, schrijft SchaatsBaas je sessies als workout naar Apple Health.
+
+### Welke iPhone heb ik nodig?
+Een iPhone met iOS 17 of nieuwer. De app is in het Nederlands.
+
+## Ondersteunde ijsbanen
+
+The app recognises these Dutch artificial-ice rinks by location. Any other rink works with a chosen lap length
+(400, 333, 250 m or custom).
+
+- De Meent, Alkmaar (400 m)
+- Jaap Eden, Amsterdam (400 m)
+- Kunstijsbaan Breda, Breda (400 m)
+- De Scheg, Deventer (400 m)
+- De Uithof, Den Haag (400 m)
+- IJssportcentrum Eindhoven, Eindhoven (400 m)
+- IJsbaan Twente, Enschede (400 m)
+- Glanerbrook, Geleen (400 m)
+- Kardinge, Groningen (400 m)
+- Kunstijsbaan Kennemerland, Haarlem (400 m)
+- Thialf, Heerenveen (400 m)
+- De Westfries, Hoorn (400 m)
+- Elfstedenhal, Leeuwarden (400 m)
+- IJshal De Vliet, Leiden (250 m)
+- Triavium, Nijmegen (333 m)
+- Schaatsbaan Rotterdam, Rotterdam (400 m)
+- Ireen Wüst IJsbaan, Tilburg (400 m)
+- Vechtsebanen, Utrecht (400 m)
+- Silverdome, Zoetermeer (250 m)
+
+## Pages
+
+- [Home](https://meno2.github.io/schaatsbaas-site/): features, screenshots, FAQ
+- [IJsbanen](https://meno2.github.io/schaatsbaas-site/ijsbanen/): supported rinks and lap lengths
+- [Support](https://meno2.github.io/schaatsbaas-site/support/): help and troubleshooting
+- [Privacybeleid](https://meno2.github.io/schaatsbaas-site/privacy/): privacy policy (all data stays on the device)
+- [Gebruiksvoorwaarden](https://meno2.github.io/schaatsbaas-site/voorwaarden/): terms of use
+
+## Not included
+
+SchaatsBaas does not sync with Strava, has no auto-pause and does not estimate calories.
